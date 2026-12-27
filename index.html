@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Santa 🎅</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: linear-gradient(135deg, #092e25, #145c40, #092e25);
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    padding: 35px 25px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.25);
+    box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+}
+
+h1 {
+    color: #ffdf80;
+    font-size: 32px;
+}
+
+.gift {
+    font-size: 75px;
+    margin: 20px;
+}
+
+p {
+    color: #f1f1f1;
+    line-height: 1.6;
+}
+
+button {
+    background: #d9233e;
+    color: white;
+    border: none;
+    padding: 16px 25px;
+    border-radius: 30px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #ff4058;
+}
+
+#result {
+    display: none;
+    margin-top: 25px;
+    padding: 20px;
+    background: rgba(255,255,255,0.13);
+    border-radius: 15px;
+}
+
+footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #ddd;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <div class="gift">🎁</div>
+
+    <h1>SECRET SANTA</h1>
+
+    <p>
+        The Christmas mystery is waiting!
+        <br>
+        Are you ready to discover your surprise?
+    </p>
+
+    <button onclick="reveal()">
+        🎄 TAP TO REVEAL
+    </button>
+
+    <div id="result">
+        <h2>🎅 Surprise!</h2>
+        <p>Your Secret Santa assignment will appear here after the secure draw is connected.</p>
+        <h1>🤫</h1>
+    </div>
+
+    <footer>
+        KEEP IT SECRET • SPREAD THE JOY ❤️
+    </footer>
+</div>
+
+<script>
+function reveal() {
+    document.getElementById("result").style.display = "block";
+}
+</script>
+
+</body>
+</html>
